@@ -1,4 +1,4 @@
-                               **Python and Deep Learning**
+# **PYTHON AND DEEP LEARNING**
 Name: Sarika Reddy Kota
 Class ID: 25
 Team ID:  1
