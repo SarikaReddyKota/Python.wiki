@@ -9,7 +9,7 @@ Various kinds of Loops
 Pycharm
 Github
 
-## # **Implementation:**
+## **Implementation:**
 1)Write a program, which reads weights (lbs.) of Nstudents into a list and convert these weights to kilograms in a separate list
 
 output is:
