@@ -1,16 +1,16 @@
 # **PYTHON AND DEEP LEARNING**
 
 ## **Objective:**
-Working with for loops
-Working with Tuples, Lists, Functions
-Various kinds of Loops
+1)Working with for loops
+2)Working with Tuples, Lists, Functions
+3)Various kinds of Loops
 
 ## **Softwares Required:**
-Pycharm
+Pycharm ,
 Github
 
 ## **Implementation:**
-1)Write a program, which reads weights (lbs.) of Nstudents into a list and convert these weights to kilograms in a separate list
+1)Write a program, which reads weights (lbs.) of N students into a list and convert these weights to kilograms in a separate list
 
 output is:
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP2/outputs/weights_output.PNG)
