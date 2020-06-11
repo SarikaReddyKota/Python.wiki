@@ -9,7 +9,7 @@ Various kinds of Loops
 Pycharm
 Github
 
-Implementation:
+# **Implementation:**
 1)Write a program, which reads weights (lbs.) of Nstudents into a list and convert these weights to kilograms in a separate list
 
 output is:
@@ -21,6 +21,7 @@ Output is:
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP2/outputs/string_output.PNG)
 
 3)Write a python program to find the wordcountin a file for each line and thenprint the output.Finally store the output back to the file.
+
 Here is the input file to count:
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP2/outputs/wordcount_input.PNG)
 
