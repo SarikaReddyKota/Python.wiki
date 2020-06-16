@@ -3,14 +3,14 @@
 ## Name: sarika Reddy Kota
 ## Class Id: 25
 
-** Objective:**
+## ** Objective:**
 To understand concepts of Inheritance, Numpy and Beautifulsoup
 
-# **softwares Required:**
+## **softwares Required:**
 Pycharm
 Github
 
-**# Implementation:**
+## **# Implementation:**
 1) Creating a employee class and constructors
 creating permanent Employee class and inheriting the properties of Employee class.
 The output is as shown as below:
