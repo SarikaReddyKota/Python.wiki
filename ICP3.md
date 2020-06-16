@@ -3,7 +3,7 @@
 ## Name: sarika Reddy Kota
 ## Class Id: 25
 
-**# Objective:**
+** Objective:**
 To understand concepts of Inheritance, Numpy and Beautifulsoup
 
 # **softwares Required:**
