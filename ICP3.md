@@ -7,7 +7,7 @@
 To understand concepts of Inheritance, Numpy and Beautifulsoup
 
 ## **softwares Required:**
-Pycharm
+Pycharm; 
 Github
 
 ## Implementation:
