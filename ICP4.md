@@ -16,6 +16,8 @@ ii) Printing both survived and sex columns from the train_df
 
 iii)Now find the correlation between those two colunms using .corr function 
 
+iv) As the correlation is positive, we should keep this feature
+
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP4/outputs/correlation.PNG)
 
 2.Implement Naïve Bayes method using scikit-learn library
@@ -28,7 +30,7 @@ ii)  Loading the glass.csv file into train_df and test_df dataframes.
 
 iii) Create X_train and Y_train datasets for the model.
 
-iv)Split the data into test and train using train_test_spilt.
+iv)Split the data into test and train using train_test_spilt with the probability of test size 0.3 and with the random_state=0
    
       x_train, x_test, y_train, y_test = train_test_split(x_train, y_train, test_size = 0.3, random_state = 0)
 Here, x_train and y_train are spiltted into train and test datasets with test_size =0.3, where test size is variable betweeen 0 and 1 and random_state is typically none, so assigned 0
@@ -53,7 +55,7 @@ ii)  Loading the glass.csv file into train_df and test_df dataframes.
 
 iii) Create X_train and Y_train datasets for the model.
 
-iv)Split the data into test and train using train_test_spilt.
+iv)Split the data into test and train using train_test_spilt with the probability of test size 0.3 and with the random_state=0
    
       x_train, x_test, y_train, y_test = train_test_split(x_train, y_train, test_size = 0.3, random_state = 0)
 Here, x_train and y_train are spiltted into train and test datasets with test_size =0.3, where test size is variable betweeen 0 and 1 and random_state is typically none, so assigned 0
