@@ -8,7 +8,7 @@ Pycharm; Github
 
 ## **IMPLEMENTATION:**
 
-1. find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?
+1.   find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?
 
 i)  Loading the train data file into train_df dataframe
 
@@ -18,7 +18,7 @@ iii)Now find the correlation between those two colunms using .corr function
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP4/outputs/correlation.PNG)
 
-2. Implement Naïve Bayes method using scikit-learn library
+2.    Implement Naïve Bayes method using scikit-learn library
    Use train_test_split to create training and testing part
    Evaluate the model on testing part using score and classification report:
 
@@ -43,7 +43,7 @@ viii)Got the classification report for the test and predicated data.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP4/outputs/nabasemethod.PNG)
 
-3.Implement linear SVMmethodusing scikit library
+3.   Implement linear SVMmethodusing scikit library
  Use train_test_split to create training and testing part
  Evaluate the model on testing part using score and classification report
 
