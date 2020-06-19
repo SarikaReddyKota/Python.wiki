@@ -1,12 +1,12 @@
 # **PYTHON AND DEEP LEARNING**
 
-# **INTRODUCTION:**
+## **INTRODUCTION:**
 Implementation of Classification Algorithms.
 
-# **SOFTWARES REQUIRED:**
+## **SOFTWARES REQUIRED:**
 Pycharm; Github
 
-# **IMPLEMENTATION:**
+## **IMPLEMENTATION:**
 
 1. find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?
 i)  Loading the train data file into train_df dataframe
