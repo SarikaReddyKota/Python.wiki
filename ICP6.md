@@ -96,6 +96,10 @@ i)Applied Kmeans to Scaled PCA dataset and then calculated the score.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP6/outputs/pca%2Bkmeans%2Bscaling_output.PNG)
 
+**OUTPUT:**
+
+![](https://github.com/SarikaReddyKota/Python/blob/master/ICP6/outputs/output.PNG)
+
 2.Visualize the clustering of first bonus question
 
  i)visualised the clustering with PCA+KMeans
