@@ -16,22 +16,22 @@ Pycharm; Github
  Remove any null values by the mean.
  Use the elbow method to find a good number of clusters with the KMeans algorithm
 
-i)  Create data frame using the given data set.
+  i) Create data frame using the given data set.
 
-ii) To find null values in the columns use isnull() method.
+ ii) To find null values in the columns use isnull() method.
 
-![](https://github.com/SarikaReddyKota/Python/blob/master/ICP6/outputs/nulls_output.PNG)
-
-iii)Now delete the null values using mean() method.
+iii) Now delete the null values using mean() method.
 
     data.loc[(data['MINIMUM_PAYMENTS'].isnull()==True),'MINIMUM_PAYMENTS']=data['MINIMUM_PAYMENTS'].mean()
     data.loc[(data['CREDIT_LIMIT'].isnull()==True),'CREDIT_LIMIT']=data['CREDIT_LIMIT'].mean()
 
-iv) using input data and plot the graph with elbow method then find the number of clusters.
+![](https://github.com/SarikaReddyKota/Python/blob/master/ICP6/outputs/nulls_output.PNG)
 
-v)  Here we got 3 clusters.
+ iv) using input data and plot the graph with elbow method then find the number of clusters.
 
-vi) Now print the WCSS output
+  v) Here we got 3 clusters.
+
+ vi) Now print the WCSS output
   
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP6/outputs/wcss_OUTPUT.PNG)
 
