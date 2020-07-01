@@ -20,7 +20,7 @@ b. change the tfidf vectorizer to use bigram and see how the accuracy changes
     
 c. Set argument stop_words='english' and see how accuracy changes
 
-  i)Creates train and test data from fetch_20newsgroups dataset.
+  i)Creates train and test data from "fetch_20newsgroups" dataset by identifying the categories using pprint and select some of the categories to save time.
 
  ii)Created SVM model.
 
@@ -32,17 +32,19 @@ v)Calculate the accuracy score.
 
 ## **change the tfidfvectorizer to use bigram**
 
- i)Changed the trained data with nggram range(1,2).
+ i)First transform the vector into bigram by setting nggram range(1,2).
 
 ii)Now Pass the trained data to fit into the created model.
 
 iii)Find predicated score on the test data
 
-iv)Calculated score.
+iv)Calculate the score.
 
 ## **Set argument stop_words='english'**
 
-i)Changed the trained data with stop words english.
+i)Setting the argument 'stop_words=english'
+***
+.
 
 ii)Create SVM model.
 
@@ -90,6 +92,12 @@ Apply word_tokenization and sentence_tokenization on the file.
 
 Apply PorterStemmer, LancastersStemmer and SnowballStemmer algorithms.
 
+pStemmer = PorterStemmer()
+
+lStemmer = LancasterStemmer()
+
+sStemmer = SnowballStemmer('english')
+
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/stemming.PNG)
 
 ## Lemmatization
@@ -104,11 +112,13 @@ Apply Lemmatization on the tokenized content using wordnet.
 
 Apply ngrams with count 3 on the tokenized content.
 
+trigrams = list(ngrams(token, 3))
+
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/Trigram.PNG)
 
 ## **Named Entity Recognition**
 
-Apply Name Entity Recognization.
+ne_chunk(pos_tag(word_tokenize(s)))
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/Name_entity.PNG)
 
