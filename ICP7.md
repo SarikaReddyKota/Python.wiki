@@ -54,7 +54,7 @@ v)Calculated score after setting the argument stop_words to english
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/Question_1_output.PNG)
 
-**## QUESTION 2:**
+## **QUESTION 2:**
 
 ## **2. Extract the following web URL text using BeautifulSoup**
 
@@ -74,11 +74,11 @@ ii) Now Create a file called 'input.txt' and written the content of the wiki pag
 
 ## **QUESTION 4:**
 
-**## Apply the following on the “input.txt”**
+## **Apply the following on the “input.txt”**
 
 --- Import nltk library and required packages.
 
-**Tokenization**
+## **Tokenization**
  
 Apply word_tokenization and sentence_tokenization on the file.
 
@@ -86,13 +86,13 @@ Apply word_tokenization and sentence_tokenization on the file.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/sentence_tokenization.PNG)
 
-**Stemming**
+## **Stemming**
 
 Apply PorterStemmer, LancastersStemmer and SnowballStemmer algorithms.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/stemming.PNG)
 
-**Lemmatization **
+## **Lemmatization **
 
 Apply POS using nltk.pos_tag() method after tokenization.
 
@@ -100,13 +100,13 @@ Apply Lemmatization on the tokenized content using wordnet.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/POS_Lemmatization.PNG)
 
-**Trigram**
+## **Trigram**
 
 Apply ngrams with count 3 on the tokenized content.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/Trigram.PNG)
 
-**Named Entity Recognition**
+## **Named Entity Recognition**
 
 Apply Name Entity Recognization.
 
