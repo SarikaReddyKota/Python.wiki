@@ -92,7 +92,7 @@ Apply PorterStemmer, LancastersStemmer and SnowballStemmer algorithms.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP7/Screenshots/stemming.PNG)
 
-## **Lemmatization **
+## Lemmatization
 
 Apply POS using nltk.pos_tag() method after tokenization.
 
