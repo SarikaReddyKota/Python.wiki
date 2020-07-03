@@ -58,7 +58,7 @@ viii)Used only one hidden layer and one output layer.
 
  ix)Hyperparameters used are Number of neurons: 30, Input Dim: 30, Activation: Relu and Activation for output: Sigmoid
 
-x)Found out the binary_crossentropy Accuracy with one hidden layer, which is 0.86
+x)Found out the binary_crossentropy Accuracy with one hidden layer, which is 0.90
 
 ### **OUTPUT:**
 
