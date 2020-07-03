@@ -12,7 +12,7 @@ Pycharm; Github
 
 ## **QUESTION 1:**
 
-**1) Add moreDense layersto the existing code and check howthe accuracy changes.**
+**Add moreDense layersto the existing code and check howthe accuracy changes.**
 
 i)Import the necessary libraries in Python which are NumPy, Pandas, Keras and Sklearn.
 
@@ -27,6 +27,10 @@ v)Hyperparameters used are Number of neurons: 20, Input Dim as 8 since there are
 vii)Added 2 Dense layers with Activation: Relu.
 
 viii)Accuracy with 2 hidden layers, is 0.73
+
+**INFERENCE:**
+
+Accuracy is increased after adding dense layers.
 
 ### **OUTPUT:**
 
@@ -70,7 +74,7 @@ ii)Initialised the sequential model and then calculated the accuarcy
 
 iii)loss score is 0.13 and accuracy is 0.96
 
-**Inference:**
+**INFERENCE:**
 
 After scaling is done, Loss decreased and Accuracy score increased.
 
