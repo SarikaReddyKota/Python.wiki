@@ -10,7 +10,7 @@ Pycharm; Github
 
 ## **IMPLEMENTATION:**
 
-**### QUESTION 1:**
+### **QUESTION 1:**
 
 **1) Add moreDense layersto the existing code and check howthe accuracy changes.**
 
@@ -28,7 +28,7 @@ vii)Added 2 Dense layers with Activation: Relu.
 
 viii)Accuracy with 2 hidden layers, is 0.73
 
-### **OUTPUT:**
+## **OUTPUT:**
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP8/Outputs/question_1_output.PNG)
 
@@ -56,7 +56,7 @@ viii)Used only one hidden layer and one output layer.
 
 x)Found out the binary_crossentropy Accuracy with one hidden layer, which is 0.86
 
-### **OUTPUT:**
+## **OUTPUT:**
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP8/Outputs/question_2_output.PNG)
 
@@ -74,6 +74,6 @@ iii)loss score is 0.13 and accuracy is 0.96
 
 After scaling is done, Loss decreased and Accuracy score increased.
 
-### **OUTPUT:**
+## **OUTPUT:**
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP8/Outputs/Question_3_output.PNG)
