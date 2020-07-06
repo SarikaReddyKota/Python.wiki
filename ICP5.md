@@ -72,7 +72,7 @@ ix)Trained the model with the train data
 
 x)Calculated R2 score and RMSE score
 
-![][(https://github.com/SarikaReddyKota/Python/blob/master/ICP5/output/Wine_2_output1.PNG)
+![](https://github.com/SarikaReddyKota/Python/blob/master/ICP5/output/Wine_2_output1.PNG)
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP5/output/wine_2_output2.PNG)
 
 As the R2 score is 0.34, we can say that the model is moderately close to the fitted line.
