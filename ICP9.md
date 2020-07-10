@@ -6,7 +6,7 @@ Neural Network, Backpropagation, Activation Function,Linear Regression, Cost/Los
 
 ## **SOFTWARE REQUIRED:**
 
-Pycharm; 
+Pycharm
 
 Github
 
