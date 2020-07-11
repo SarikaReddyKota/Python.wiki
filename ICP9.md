@@ -94,9 +94,9 @@ vi)Loss function used is categorical_crossentropy, metric used is accuracy, batc
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP9/outputs/after_scaling.PNG)
 
-## **INFERENCE:**
+**INFERENCE:**
 
-After we run the code, without scaling the images, I infered that loss increased and accuracy has decreased.
+After we run the code, without scaling the images, I inferred that loss increased and accuracy has decreased.
 
 
 
