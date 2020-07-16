@@ -26,11 +26,11 @@ iii)The activation function in the output layer should be softmax as it works be
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/1.PNG)
 
-iv)Calculated the data loss and accuracy
+iv)Calculate the data loss and accuracy
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/2.PNG)
 
-v)Plotted the loss and accuracy
+v)Plot the loss and accuracy
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/3.PNG)
 
@@ -46,13 +46,13 @@ iii)Now Plot the loss and accuracy
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/5.PNG)
 
-**3. Apply the code on 20_newsgroup data set **
+**3. Apply the code on 20_newsgroup data set**
 
 Here we are using 20newsgroup data and the change the output neurons to 20.
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/6.PNG
 
-**Bonus Question 1: **
+**Bonus Question 1:**
 
 Plot loss and accuracy using History object
 
