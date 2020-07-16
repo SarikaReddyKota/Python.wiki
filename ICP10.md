@@ -64,3 +64,7 @@ Predicting the fourth sample
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/7.PNG)
 
+## **VIDEO LINK:**
+
+https://www.youtube.com/watch?v=k546ZXJhtms&t=66s
+
