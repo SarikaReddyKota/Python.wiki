@@ -1,6 +1,6 @@
 ## **INTRODUCTION:**
 
-The objective of this ICP is to learn about embedding layer in keras.Performing sentimental analysis on IMDB and fetch_20newsgroups datasets.
+Embedding layer in keras and Performing sentimental analysis on IMDB and fetch_20newsgroups datasets.
 
 ## **SOFTWARE REQUIRED:**
 
