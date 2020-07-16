@@ -50,7 +50,7 @@ iii)Now Plot the loss and accuracy
 
 Here we are using 20newsgroup data and the change the output neurons to 20.
 
-![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/6.PNG
+![](https://github.com/SarikaReddyKota/Python/blob/master/ICP10/outputs/6.PNG)
 
 **Bonus Question 1:**
 
