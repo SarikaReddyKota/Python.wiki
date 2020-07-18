@@ -86,4 +86,8 @@ iv)Plot graph for both loss and accuracy
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP11/outputs/11.PNG)
 
+## **VIDEO LINK:**
+
+https://www.youtube.com/watch?v=D0gvCTh_VzE
+
 
