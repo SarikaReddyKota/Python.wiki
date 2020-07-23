@@ -121,3 +121,7 @@ v)Plot graph for both loss and accuracy.
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP12/Outputs/9.PNG)
 
 1[](https://github.com/SarikaReddyKota/Python/blob/master/ICP12/Outputs/10.PNG)
+
+## **VIDEO LINK:**
+
+https://www.youtube.com/watch?v=MNAdDL2rlNI
