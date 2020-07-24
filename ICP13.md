@@ -70,6 +70,10 @@ iv)Reconstructed Image with noise in the x_test data
 
 ![](https://github.com/SarikaReddyKota/Python/blob/master/ICP13/Outputs/11.PNG)
 
+## **VIDEO LINK:**
+
+https://www.youtube.com/watch?v=FWto1fX6MjI
+
 
 
 
